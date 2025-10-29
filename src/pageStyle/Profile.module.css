@@ -1,0 +1,79 @@
+.profileContainer {
+  background-color: #121212;
+  color: #fff;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.profileCard {
+  display: flex;
+  align-items: center;
+  background: #1e1e1e;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: gray;
+  margin-right: 15px;
+}
+
+.userInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.userName {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.userEmail {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.eventsButton {
+  background: #ff0055;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: background 0.3s;
+}
+
+.eventsButton:hover {
+  background: #ff3366;
+}
+
+.cardsContainer {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.cardImg {
+  width: 200px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.cardImg:hover {
+  transform: scale(1.05);
+}

@@ -1,0 +1,131 @@
+* {
+ padding: 0;
+ margin: 0;
+ box-sizing: border-box;
+}
+
+.body {
+    background:rgba(23, 23, 23, 1);
+    min-height: 100vh;
+    padding: 20px;
+    color: rgba(23, 23, 23, 1);
+    
+}
+.container {
+    background: rgba(23, 23, 23, 1);
+    min-height: 100vh;
+    padding: 20px;
+    color: #fff; /* Изменено на белый для контраста */
+    max-width: 1440px;
+    width: 100%; /* Добавлено */
+    margin: 0 auto; /* Центрирование контейнера */
+}
+
+.header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    
+    border-radius: 15px;
+    margin-bottom: 75px;
+}
+
+.tusa {
+    font-family: "Bruno Ace SC", sans-serif;
+    font-weight: 400;
+    font-size: 55px;
+    color: #fff;
+    margin: 0;
+}
+
+.findInput {
+    border: 1px solid #fff;
+    border-radius: 30px;
+    padding: 10px 20px;
+    width: 270px;
+    height: 50px;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+    color: rgba(255, 255, 255, 0.7);
+    background: transparent;
+    
+}
+
+.findInput::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+.mapContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: '100%';
+    height: '100%';
+    margin-bottom: 75px;
+}
+.enterProfileBtn {
+    border-radius: 30px;
+    padding: 10px;
+    width: 170px;
+    height: 50px;
+    background: rgba(255, 255, 255, 0.5);
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+    color: #222;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+}
+::placeholder {
+   text-align: center;
+}
+.enterProfileBtn:hover {
+    background: rgba(255, 255, 255, 0.8);
+}
+.buttonsContainer {
+    display: flex;
+    justify-content: flex-end; 
+    width: 50%;
+    margin-bottom: 75px; 
+    gap: 15px; 
+}
+.filterBtns {
+    border-radius: 30px;
+    padding: 10px;
+    width: 258px;
+    height: 50px;
+    background: rgba(255, 255, 255, 0.5);
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 25px;
+    color: #222;
+    border: none;
+    cursor: pointer;
+    margin: 10px;
+    transition: all 0.3s ease;
+}
+
+.filterBtns:hover {
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.cardImg {
+    border-radius: 30px;
+    width: 258px;
+    height: 400px;
+    margin: 10px;
+    object-fit: cover;
+}
+
+
+
+.cardsContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
